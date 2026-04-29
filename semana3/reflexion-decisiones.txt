@@ -1,8 +1,8 @@
 Reflexión sobre decisiones responsables – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Michael Steven Cardenas Ricaurte
+Fecha: 29 de abril del 2026
+Nombre de la rama: michael_cardenas
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 - convivencia en internet
 
-Respuesta:
+Respuesta: Es importante ser responsables al momento de compartir información, publicar o interactuar en paginas web
+porque no sabemos si esa información sea verdadera o si esa plataforma sea confiable por eso es importe verificar la 
+información antes de compartir o interactúan en plataformas, ya que les causar daño a personas al compartir un contenido
+falso y también nos podemos hacer daño a nosotros si no sabemos si en esa paginas que participemos tenga algun virus y nos 
+puedan extraer nuestra información, entonces debemos tener cierta responsabilidad digital para poder tener una convivencia 
+sana en internet, en conclusión siempre debemos de pensar y analizar bien las cosas antes de tomar una decisión para que no
+valla haber errores.
